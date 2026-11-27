@@ -1,13 +1,10 @@
-import React, { useState } from "react";
+import React from "react";
 import styles from "./Menu.module.scss";
-import img1 from "../../images/prednja strana.jpg";
-import img2 from "../../images/zadnja strana.jpg";
 
 const Menu = () => {
   return (
     <div className={styles.container}>
-      <img src={img1}/>
-      <img src={img2}/>
+      <iframe src="/GARAZAPRINT.pdf" width="100%" height="100%" style={{ border: "none" }} />
     </div>
   );
 };
